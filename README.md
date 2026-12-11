@@ -2,11 +2,6 @@
 
 **ScryptSync (Live Code Interviewer)** is a real-time collaborative coding and technical interview platform combining synchronized code editing, multi-language execution, WebRTC video conferencing, and AI-powered interview reports.
 
-## 🌐 Demonstrations
-
-- [Interview Recording](https://youtu.be/WA-tuJGg9PI) 
-- [Final Interview Report](https://youtu.be/01Qnqo36DVc)
-
 ## 🔧 Key Features
 
 - **Synchronized Code Editor**: Uses Monaco, the same editor base as VS Code, allowing real-time editing for a smooth collaborative experience.
